@@ -1,5 +1,10 @@
 # 📊 Projeto Final: Mineração de Dados Aplicada a Risco de Crédito (Mineral)
 
+## Integrantes
+Anna Beatriz de Oliveira 
+Leticia Monteiro Feitosa
+Luis Gustavo Oliveira
+
 ## Introdução
 
 Este projeto de **Mineração de Dados (Data Mining)** foi desenvolvido no contexto do curso de Multiplatform Software Development da FATEC Praia Grande, no sexto semestre, e aborda o desafio real de risco de crédito da companhia Mineral. O modelo de crédito desatualizado da empresa está concedendo cartões a um alto número de maus pagadores (`ALVO_MAU = 1`), o que gera problemas financeiros.
